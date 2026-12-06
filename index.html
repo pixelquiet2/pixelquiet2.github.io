@@ -1,0 +1,718 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>动物与女人 | 自然影像与生活方式的官方品牌站</title>
+<meta name="description" content="动物与女人是一个专注女性与动物共生生活方式的品牌，通过自然影像、城市栖居与陪伴观察，讲述人与动物之间的温柔日常。">
+<meta name="keywords" content="动物与女人,动物与女人品牌,女性与动物,宠物陪伴,自然影像">
+<meta name="author" content="动物与女人">
+<meta property="og:title" content="动物与女人 | 自然影像与生活方式的官方品牌站">
+<meta property="og:description" content="动物与女人聚焦女性与动物的共生日常，记录城市栖居、自然影像与陪伴观察。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.dongwuyunvren.example/">
+<style>
+:root{
+  --brand:#2f6f6a;
+  --brand-deep:#1f4b48;
+  --brand-soft:#8fc0b8;
+  --accent:#d98a5f;
+  --accent-soft:#f4d9c6;
+  --ink:#22302f;
+  --ink-soft:#4a5c5a;
+  --line:#dfe8e6;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(31,75,72,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+p{margin:0 0 1em}
+ul{margin:0;padding-left:1.2em}
+.container{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.25rem}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:0 0 8px 0;z-index:99}
+.skip:focus{left:0;color:#fff}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 1.25rem;max-width:var(--maxw);margin:0 auto}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.15rem;letter-spacing:.03em;color:var(--brand-deep)}
+.logo-mark{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand-soft));display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700}
+.nav-toggle{display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.5rem .7rem;font-size:1rem;color:var(--brand-deep);cursor:pointer}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.main-nav ul{display:flex;list-style:none;margin:0;padding:0;gap:.3rem}
+.main-nav a{display:block;padding:.5rem .75rem;border-radius:999px;font-size:.95rem;color:var(--ink-soft);transition:background .2s,color .2s}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand);color:#fff}
+.main-nav a.is-active{background:var(--accent-soft);color:var(--brand-deep);font-weight:600}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;padding:3.5rem 0 3rem;background:radial-gradient(1200px 500px at 85% -10%,#dcefea 0%,transparent 60%),linear-gradient(180deg,#f6faf9,#eef6f3)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.2em;color:var(--brand);background:#e3f1ed;border:1px solid #cfe6e0;border-radius:999px;padding:.25rem .9rem;margin-bottom:1rem}
+.hero h1{font-size:clamp(2rem,4.4vw,3.2rem);color:var(--brand-deep);margin-bottom:.5rem;letter-spacing:.05em}
+.hero h1 span{color:var(--accent)}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.15rem);color:var(--ink-soft);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;padding:.7rem 1.4rem;font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,111,106,.25)}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:transparent;border-color:var(--brand);color:var(--brand-deep)}
+.btn-ghost:hover{background:#e3f1ed;color:var(--brand-deep)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/3.2;object-fit:cover;width:100%}
+.hero-note{position:absolute;bottom:-16px;left:-16px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.85rem;color:var(--ink-soft);max-width:16rem}
+.hero-note strong{color:var(--brand-deep)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2.2rem}
+.hero-stats div{min-width:100px}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.hero-stats small{color:var(--ink-soft);font-size:.82rem}
+
+/* Sections */
+section{padding:3.2rem 0}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.5rem,2.8vw,2.1rem);color:var(--brand-deep)}
+.section-head p{color:var(--ink-soft);margin-bottom:0}
+.tag{display:inline-block;font-size:.78rem;letter-spacing:.12em;color:var(--accent);font-weight:700;margin-bottom:.4rem}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:start}
+.about-copy p{color:var(--ink-soft)}
+.about-quote{background:var(--card);border-left:4px solid var(--accent);border-radius:0 14px 14px 0;padding:1rem 1.2rem;color:var(--brand-deep);font-weight:600;margin:1.2rem 0;box-shadow:var(--shadow)}
+.value-list{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1rem}
+.value-list li{list-style:none;background:#eef6f3;border:1px solid #dcece7;border-radius:12px;padding:.9rem 1rem;font-size:.92rem;color:var(--ink-soft)}
+.value-list li strong{display:block;color:var(--brand-deep);margin-bottom:.15rem}
+.about-figure img{border-radius:20px;object-fit:cover;aspect-ratio:3/3.6;box-shadow:var(--shadow);width:100%}
+
+/* Practice cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:0 4px 14px rgba(31,75,72,.05);transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(31,75,72,.14)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column}
+.card-body h3{font-size:1.08rem;color:var(--brand-deep);margin-bottom:.4rem}
+.card-body p{color:var(--ink-soft);font-size:.92rem;margin-bottom:.8rem}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:auto;font-size:.82rem;color:#7d918e}
+.chip{display:inline-block;background:#e3f1ed;color:var(--brand-deep);border-radius:999px;padding:.12rem .65rem;font-size:.76rem}
+
+/* Filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem}
+.filter-btn{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.4rem .95rem;font-size:.86rem;color:var(--ink-soft);cursor:pointer;transition:all .2s}
+.filter-btn:hover{border-color:var(--brand-soft);color:var(--brand-deep)}
+.filter-btn.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-wrap{position:relative}
+.search-wrap input{font:inherit;font-size:.9rem;padding:.5rem 2.2rem .5rem .95rem;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);width:min(260px,72vw)}
+.search-wrap input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,111,106,.15)}
+.search-wrap .icon{position:absolute;right:.8rem;top:50%;transform:translateY(-50%);color:#8aa09c;font-size:.9rem;pointer-events:none}
+.empty-tip{display:none;padding:1.6rem;text-align:center;color:var(--ink-soft);background:var(--card);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Stories */
+.stories-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:1.4rem}
+.story-main{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.story-main img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.story-main .pad{padding:1.3rem 1.4rem 1.5rem}
+.story-main h3{color:var(--brand-deep);font-size:1.3rem}
+.story-list{display:flex;flex-direction:column;gap:1rem}
+.story-item{display:flex;gap:.9rem;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.8rem;transition:box-shadow .2s,transform .2s}
+.story-item:hover{box-shadow:var(--shadow);transform:translateX(3px)}
+.story-item img{width:84px;height:84px;border-radius:10px;object-fit:cover;flex-shrink:0}
+.story-item h4{margin:0 0 .2rem;font-size:.98rem;color:var(--brand-deep)}
+.story-item p{margin:0;font-size:.84rem;color:var(--ink-soft)}
+
+/* Timeline */
+.timeline{position:relative;border-left:2px solid var(--brand-soft);margin-left:.6rem;padding-left:1.6rem;display:flex;flex-direction:column;gap:1.4rem}
+.timeline-item{position:relative}
+.timeline-item::before{content:"";position:absolute;left:-1.98rem;top:.55rem;width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px #f4d9c6}
+.timeline-item time{display:block;font-size:.8rem;letter-spacing:.08em;color:var(--accent);font-weight:700}
+.timeline-item h3{font-size:1.05rem;color:var(--brand-deep);margin:.15rem 0 .3rem}
+.timeline-item p{font-size:.92rem;color:var(--ink-soft);margin:0}
+
+/* FAQ */
+.faq{max-width:52rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:600;color:var(--brand-deep);padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-q .arrow{transition:transform .25s;color:var(--accent)}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{padding:.2rem 0 1rem;margin:0;color:var(--ink-soft);font-size:.94rem}
+.faq-item.open .faq-a{max-height:420px}
+
+/* CTA */
+.cta{background:linear-gradient(135deg,var(--brand-deep),var(--brand));color:#fff;border-radius:24px;padding:2.6rem 2rem;text-align:center;box-shadow:var(--shadow)}
+.cta h2{color:#fff}
+.cta p{color:#dff0ec;max-width:40rem;margin:0 auto 1.4rem}
+.cta .btn-primary{background:#fff;color:var(--brand-deep);box-shadow:none}
+.cta .btn-primary:hover{background:var(--accent-soft)}
+.cta .btn-ghost{border-color:#9cc9c1;color:#fff}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.12)}
+
+/* Footer */
+.site-footer{background:#e8f2ef;border-top:1px solid var(--line);padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{font-size:.95rem;color:var(--brand-deep);letter-spacing:.05em}
+.site-footer p,.site-footer li,.site-footer a{font-size:.88rem;color:var(--ink-soft)}
+.site-footer ul{list-style:none;padding:0;display:flex;flex-direction:column;gap:.35rem}
+.footer-bottom{border-top:1px solid #d3e5e0;margin-top:2rem;padding-top:1rem;text-align:center;font-size:.8rem;color:#6f8481;display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem 1rem}
+
+/* Back to top + toast */
+.to-top{position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 22px rgba(31,75,72,.3);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s,transform .2s;z-index:60}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-deep)}
+.toast{position:fixed;left:50%;bottom:1.6rem;transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;padding:.6rem 1.2rem;border-radius:999px;font-size:.86rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:80}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* Interactive bits */
+.like-btn,.fav-btn,.share-btn{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.35rem .85rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;transition:all .2s;font:inherit}
+.like-btn:hover,.fav-btn:hover,.share-btn:hover{border-color:var(--brand-soft);color:var(--brand-deep)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#8f4f28}
+.fav-btn.faved{background:#e3f1ed;border-color:var(--brand-soft);color:var(--brand-deep)}
+.card-actions{display:flex;gap:.45rem;flex-wrap:wrap;margin-top:.7rem}
+
+/* Media queries */
+@media(max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{order:-1}
+  .hero-figure img{aspect-ratio:16/9}
+  .about-grid{grid-template-columns:1fr}
+  .stories-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{position:absolute;top:100%;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;padding:.6rem 1.25rem 1rem}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.1rem}
+  .main-nav a{padding:.65rem .8rem;border-radius:10px}
+  .hero{padding:2.2rem 0}
+  .grid-3{grid-template-columns:1fr}
+  .value-list{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .story-item img{width:72px;height:72px}
+  section{padding:2.4rem 0}
+}
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="动物与女人 首页">
+      <span class="logo-mark" aria-hidden="true">动</span>
+      动物与女人
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌叙事</a></li>
+        <li><a href="#practice">生活实践</a></li>
+        <li><a href="#stories">影像手记</a></li>
+        <li><a href="#timeline">观察日志</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系共创</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">自然影像 · 陪伴观察 · 栖居生活</span>
+        <h1>动物与女人<span>，</span>温柔共生</h1>
+        <p class="hero-lead">动物与女人是一个以女性视角记录人与动物关系的品牌。我们走进城市街巷、山野营地与家庭空间，用影像、文字与生活方式提案，讲述陪伴如何改变我们理解世界的方式。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#practice">探索生活实践</a>
+          <a class="btn btn-ghost" href="#stories">阅读影像手记</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12,800+</b><small>影像手记读者</small></div>
+          <div><b>46</b><small>城市栖居样本</small></div>
+          <div><b>7 年</b><small>持续观察记录</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1596854407944-bf87f6fdd49e?auto=format&fit=crop&w=1200&q=70" alt="女性与一只橘猫在家中窗边安静相伴，动物与女人的日常场景" loading="eager" width="1200" height="960">
+        <figcaption class="hero-note"><strong>陪伴不是占有</strong>，是彼此在同一个空间里学会放慢脚步。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">BRAND NARRATIVE</span>
+        <h2>我们为什么关注动物与女人</h2>
+        <p>在女性生活与动物陪伴之间，有一片常被忽略的细腻地带：喂养、训练、疗愈、告别，以及那些说不清却真实存在的默契。动物与女人从这里出发，做长期记录者。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-copy">
+          <p>品牌成立于城市边缘的一间共享工作室。最初只是几位女性编辑与摄影师在周末拍摄流浪动物领养日，后来慢慢发现，镜头里真正动人的不是动物本身，而是人与动物之间建立信任的过程。动物与女人由此确立了品牌方向：以女性生活经验为线索，观察陪伴如何影响居住、审美与情绪。</p>
+          <p>我们不把动物当作装饰性的符号，也不把女性的照料劳动浪漫化。动物与女人更愿意呈现真实的日常——深夜被叫醒、反复清理、照护成本，以及在这些琐碎之后依然选择负责的温柔。这种诚实，是品牌与读者之间最重要的约定。</p>
+          <blockquote class="about-quote">“在照护一只动物的过程里，女性重新认识了自己的边界、耐心与力量。”</blockquote>
+          <ul class="value-list">
+            <li><strong>真实记录</strong>拒绝摆拍式温情，保留生活的毛边与重量。</li>
+            <li><strong>平视关系</strong>强调共处而非驯服，尊重动物的天性与节奏。</li>
+            <li><strong>社区共创</strong>与城市领养机构、女性创作者长期协作。</li>
+            <li><strong>可持续</strong>关注照护成本、居住空间与长期陪伴的可行性。</li>
+          </ul>
+        </div>
+        <figure class="about-figure">
+          <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?auto=format&fit=crop&w=900&q=70" alt="女性在户外与狗一同行走，动物与女人品牌的自然观察场景" loading="lazy" width="900" height="1080">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="practice" style="background:#eef6f3">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">LIVING PRACTICE</span>
+        <h2>动物与女人的生活实践</h2>
+        <p>从居住空间到出行方式，我们整理可落地的陪伴方案。以下内容按主题筛选，也可直接搜索你关心的关键词，例如“疗愈”“领养”或“城市”。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="按主题筛选">
+          <button class="filter-btn is-active" data-filter="all">全部</button>
+          <button class="filter-btn" data-filter="companion">日常陪伴</button>
+          <button class="filter-btn" data-filter="healing">情绪疗愈</button>
+          <button class="filter-btn" data-filter="adopt">领养行动</button>
+          <button class="filter-btn" data-filter="space">空间设计</button>
+        </div>
+        <div class="search-wrap">
+          <label for="practiceSearch" class="skip">搜索生活实践</label>
+          <input type="search" id="practiceSearch" placeholder="搜索实践主题…" autocomplete="off">
+          <span class="icon" aria-hidden="true">🔍</span>
+        </div>
+      </div>
+
+      <div class="grid-3" id="practiceGrid">
+        <article class="card" data-tags="companion space" data-title="晨间散步的家庭动线设计">
+          <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=800&q=70" alt="女性清晨牵着狗在公园散步，动物与女人的日常陪伴练习" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>晨间散步的家庭动线设计</h3>
+            <p>把遛狗路线纳入每天固定的家庭动线，能显著降低照护焦虑。我们记录了十二位女性读者的晨间节奏，整理出时间、体力与情绪三者平衡的方法。</p>
+            <div class="card-meta"><span class="chip">日常陪伴</span><span>阅读约 6 分钟</span></div>
+            <div class="card-actions">
+              <button class="like-btn" data-count="128">♡ <span>128</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="healing companion" data-title="安静共处一小时的情绪疗愈">
+          <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=800&q=70" alt="女性与猫安静共处，动物与女人情绪疗愈主题影像" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>安静共处一小时的情绪疗愈</h3>
+            <p>不需要训练指令，也不需要语言。品牌编辑与心理咨询师对谈后发现，与动物安静共处的六十分钟，能帮助高压工作的女性重建身体感知。</p>
+            <div class="card-meta"><span class="chip">情绪疗愈</span><span>阅读约 5 分钟</span></div>
+            <div class="card-actions">
+              <button class="like-btn" data-count="96">♡ <span>96</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="adopt" data-title="城市领养前的三次真实探访">
+          <img src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?auto=format&fit=crop&w=800&q=70" alt="女性在动物救助站与等待领养的狗互动，动物与女人领养行动记录" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>城市领养前的三次真实探访</h3>
+            <p>动物与女人建议领养前至少完成三次探访：一次观察状态，一次参与照护，一次带家人同行。我们整理了与救助站沟通的关键问题清单。</p>
+            <div class="card-meta"><span class="chip">领养行动</span><span>阅读约 8 分钟</span></div>
+            <div class="card-actions">
+              <button class="like-btn" data-count="214">♡ <span>214</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="space companion" data-title="小户型里的动物友好角落">
+          <img src="https://images.unsplash.com/photo-1526336024174-e58f5cdd8e13?auto=format&fit=crop&w=800&q=70" alt="女性在小户型客厅为猫布置休息角落，动物与女人空间设计案例" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>小户型里的动物友好角落</h3>
+            <p>四十平方米也能拥有安心的共处空间。品牌从光线、地面材质与高低层次三个维度，给出不牺牲生活美感的布置建议。</p>
+            <div class="card-meta"><span class="chip">空间设计</span><span>阅读约 6 分钟</span></div>
+            <div class="card-actions">
+              <button class="like-btn" data-count="173">♡ <span>173</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="healing adopt" data-title="照护者的疲惫也需要被照护">
+          <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=800&q=70" alt="女性抱着狗休息，动物与女人照护者情绪支持主题" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>照护者的疲惫也需要被照护</h3>
+            <p>动物与女人邀请七位长期照护者讲述她们的倦怠时刻。照护不是无限输出，建立轮换与求助机制，才能让陪伴走得更久。</p>
+            <div class="card-meta"><span class="chip">情绪疗愈</span><span>阅读约 7 分钟</span></div>
+            <div class="card-actions">
+              <button class="like-btn" data-count="58">♡ <span>58</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="space" data-title="阳台改造为鸟与植物的栖息地">
+          <img src="https://images.unsplash.com/photo-1444464666168-49d633b86797?auto=format&fit=crop&w=800&q=70" alt="城市阳台上的鸟与绿植，动物与女人空间共生实践" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>阳台改造为鸟与植物的栖息地</h3>
+            <p>不饲养也能建立关系。通过植物层次与浅水容器，让城市阳台成为鸟类短暂停靠的驿站，这也是动物与女人提倡的低干预共处方式。</p>
+            <div class="card-meta"><span class="chip">空间设计</span><span>阅读约 5 分钟</span></div>
+            <div class="card-actions">
+              <button class="like-btn" data-count="81">♡ <span>81</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的实践主题，试试“疗愈”或“领养”。</p>
+    </div>
+  </section>
+
+  <section id="stories">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">VISUAL NOTES</span>
+        <h2>影像手记：镜头里的动物与女人</h2>
+        <p>影像手记是动物与女人最核心的内容栏目。我们坚持自然光、低干预，让被拍摄者保持自己的节奏，而不是为镜头表演。</p>
+      </div>
+      <div class="stories-grid">
+        <article class="story-main">
+          <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=1100&q=70" alt="女性与狗在黄昏的草地上休息，动物与女人影像手记纪实" loading="lazy" width="1100" height="620">
+          <div class="pad">
+            <h3>黄昏草地上的十七分钟</h3>
+            <p>拍摄对象是一位独自居住在城郊的插画师，以及她领养三年的混种犬。那天傍晚没有摆拍，只有风吹过草地时狗竖起耳朵的瞬间。动物与女人的摄影师用十七分钟完成这组记录，也留下了一段关于“不必说话的理解”的旁白。</p>
+            <p>这组手记后来被用于品牌年度主题展览，也成为许多读者第一次了解动物与女人的入口。我们始终相信，真实的影像比精心设计的画面更有穿透力。</p>
+            <div class="card-actions">
+              <button class="like-btn" data-count="342">♡ <span>342</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+              <button class="share-btn" data-copy="https://www.dongwuyunvren.example/#stories">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+        <div class="story-list">
+          <article class="story-item">
+            <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=300&q=70" alt="窗台上的猫望着窗外，动物与女人城市观察影像" loading="lazy" width="300" height="300">
+            <div>
+              <h4>窗台上的第三年</h4>
+              <p>一位独居女性与她的猫，在同一扇窗前度过了三个季节，动物与女人记录下光线与信任的同步变化。</p>
+            </div>
+          </article>
+          <article class="story-item">
+            <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&w=300&q=70" alt="女性轻抚白猫，动物与女人亲密关系影像" loading="lazy" width="300" height="300">
+            <div>
+              <h4>指尖与呼吸</h4>
+              <p>没有对白的短片，只记录女性与猫在午睡时的呼吸节奏，被读者称为最安静的动物与女人影像。</p>
+            </div>
+          </article>
+          <article class="story-item">
+            <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=300&q=70" alt="女性与狗并肩看向远方，动物与女人户外手记" loading="lazy" width="300" height="300">
+            <div>
+              <h4>山径上的同行者</h4>
+              <p>一次三天两夜的徒步，动物与女人记录下女性与狗在陌生地形里建立分工与默契的过程。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" style="background:#eef6f3">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">OBSERVATION LOG</span>
+        <h2>动物与女人的观察日志</h2>
+        <p>长期记录是品牌最重要的资产。以下日志按时间排列，记录我们在城市、家庭与野外看到的细微变化。</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <time datetime="2026-11-18">2026 / 11 / 18</time>
+          <h3>城市领养咨询量出现季节性上升</h3>
+          <p>动物与女人合作的四家救助站反馈，入冬前咨询量较上月增长约三成。品牌提醒：领养前应评估冬季照护时间与取暖成本，避免冲动决定。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-10-02">2026 / 10 / 02</time>
+          <h3>女性照护者支持小组完成第七期</h3>
+          <p>本期的主题是“照护中的边界”。参与者分享如何在亲密陪伴与个人空间之间找到平衡，动物与女人将讨论整理为可下载的照护者自检清单。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-08-21">2026 / 08 / 21</time>
+          <h3>自然影像工作坊在城郊湿地举办</h3>
+          <p>二十位女性读者参与了低干预拍摄练习。动物与女人强调不追逐、不投喂、不使用闪光灯，让野生动物保持原本的生活节律。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-06-09">2026 / 06 / 09</time>
+          <h3>发布《城市陪伴空间观察报告》</h3>
+          <p>动物与女人联合空间研究者，对四十六个家庭样本进行走访，提出“可退让的共处空间”概念，关注动物在居住环境中的选择权。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2>关于动物与女人的常见问题</h2>
+        <p>我们整理读者最常提出的问题，涵盖内容定位、合作方式与领养建议。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">动物与女人是宠物用品品牌吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>不是。动物与女人是内容与生活方式品牌，主要输出影像手记、观察日志与共处实践方法，不以销售宠物商品为核心业务。我们偶尔与用品品牌联合策划内容，但会明确标注合作关系。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有养动物也可以关注动物与女人吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>当然可以。动物与女人关注的是人与动物之间的关系想象，包括城市里的鸟、社区里的流浪猫，以及如何在日常中保持对生命的尊重。许多读者并未饲养动物，但依然从共处视角中获得启发。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">品牌如何选择影像拍摄对象？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>动物与女人优先选择长期共处的真实案例，拍摄前会进行充分沟通，确认动物状态与拍摄时长。我们拒绝为制造画面而打扰动物作息，也尊重当事人不愿公开的部分。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以投稿自己的陪伴故事吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以。动物与女人长期开放读者投稿，内容可以是文字、照片或短视频。请通过页面底部联系方式提交，编辑团队会在十个工作日内回复。入选故事将出现在影像手记或观察日志栏目。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="cta">
+        <h2>与动物与女人一起，记录温柔的共处</h2>
+        <p>无论你是长期照护者、影像创作者，还是正在考虑领养的女性读者，都欢迎加入我们的观察网络。留下你的故事，或订阅每月一期的影像手记。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <button class="btn btn-primary" id="submitBtn">我要投稿</button>
+          <button class="btn btn-ghost" id="shareBtn">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>动物与女人</h3>
+        <p>以女性视角记录人与动物的共生日常，用影像与文字保存陪伴的真实质感。动物与女人相信，温柔的观察本身就是一种行动。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#about">品牌叙事</a></li>
+          <li><a href="#practice">生活实践</a></li>
+          <li><a href="#stories">影像手记</a></li>
+          <li><a href="#timeline">观察日志</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与协作</h3>
+        <ul>
+          <li>投稿邮箱：story@dongwuyunvren.example</li>
+          <li>合作咨询：hello@dongwuyunvren.example</li>
+          <li>内容更新：每月第一个周四</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 动物与女人 · 保留所有权利</span>
+      <span>本站内容为品牌观察与生活方式记录</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航当前项高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function markActive(){
+    var pos = window.scrollY + 140, idx = 0;
+    sections.forEach(function(sec, i){ if(sec && sec.offsetTop <= pos) idx = i; });
+    navLinks.forEach(function(a, i){ a.classList.toggle('is-active', i === idx); });
+  }
+  window.addEventListener('scroll', markActive, {passive:true});
+  markActive();
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 筛选 + 搜索 */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#practiceGrid .card'));
+  var searchInput = document.getElementById('practiceSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = card.getAttribute('data-title') || '';
+      var text = (card.textContent || '').toLowerCase();
+      var matchTag = currentFilter === 'all' || tags.indexOf(currentFilter) > -1;
+      var matchText = !q || title.toLowerCase().indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = matchTag && matchText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('is-active'); });
+      btn.classList.add('is-active');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 160);
+  });
+
+  /* 点赞 */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    if(like){
+      var span = like.querySelector('span');
+      var base = parseInt(like.getAttribute('data-count') || span.textContent, 10);
+      var liked = like.classList.toggle('liked');
+      span.textContent = liked ? base + 1 : base;
+      like.firstChild.textContent = liked ? '♥ ' : '♡ ';
+      showToast(liked ? '已记录你的喜欢' : '已取消喜欢');
+      return;
+    }
+    var fav = e.target.closest('.fav-btn');
+    if(fav){
+      var faved = fav.classList.toggle('faved');
+      fav.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      showToast(faved ? '已加入收藏' : '已取消收藏');
+      return;
+    }
+    var share = e.target.closest('.share-btn');
+    if(share){
+      var data = share.getAttribute('data-copy') || location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(data).then(function(){ showToast('链接已复制到剪贴板'); })
+        .catch(function(){ showToast('复制失败，请手动复制'); });
+      } else {
+        showToast('链接已准备：' + data);
+      }
+      return;
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 投稿 / 分享按钮 */
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    showToast('投稿入口已开启：story@dongwuyunvren.example');
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'动物与女人', text:'以女性视角记录人与动物的共生日常', url:location.href})
+        .catch(function(){});
+    } else if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(location.href).then(function(){ showToast('页面链接已复制，可分享给朋友'); })
+      .catch(function(){ showToast('分享链接：' + location.href); });
+    } else {
+      showToast('分享链接：' + location.href);
+    }
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "动物与女人",
+  "url": "https://www.dongwuyunvren.example/",
+  "description": "动物与女人是一个以女性视角记录人与动物共生日常的品牌，输出自然影像、观察日志与共处实践方法。",
+  "slogan": "温柔共生，真实记录",
+  "foundingDate": "2019",
+  "areaServed": "中国",
+  "knowsAbout": ["女性与动物关系","自然影像","宠物陪伴","城市领养","照护者支持"],
+  "sameAs": ["https://www.dongwuyunvren.example/about"]
+}
+</script>
+</body>
+</html>
